@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSA Game Challenges — 10 Interactive Data Structure Games</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- HOME SCREEN -->
+    <section id="home-screen" class="home-screen">
+      <header class="hero-header">
+        <div class="hero-badge">INTERACTIVE DATA STRUCTURES ARCADE</div>
+        <h1>DSA Game Challenges</h1>
+        <p class="hero-subtitle">
+          Master <strong>Stack</strong>, <strong>Queue</strong>, <strong>Priority Queue (Heap)</strong>,
+          <strong>Graph (BFS/DFS)</strong>, <strong>Sorting</strong> &amp; <strong>Binary Search</strong> across 10 playable games.
+        </p>
+        <div class="hero-stats" id="hero-stats"></div>
+      </header>
+
+      <div class="filter-bar">
+        <button class="filter-chip active" data-filter="all">All 10 Games</button>
+        <button class="filter-chip" data-filter="Stack">Stack</button>
+        <button class="filter-chip" data-filter="Queue">Queue</button>
+        <button class="filter-chip" data-filter="Priority Queue">Priority Queue</button>
+        <button class="filter-chip" data-filter="Graph">Graph</button>
+      </div>
+
+      <main id="game-grid" class="game-grid"></main>
+
+      <footer class="home-footer">
+        Built as a zero-dependency web arcade &bull; Every game visualizes its underlying data structure in real time.
+      </footer>
+    </section>
+
+    <!-- GAME VIEW -->
+    <section id="game-screen" class="game-screen hidden">
+      <div class="arcade-frame">
+        <header class="arcade-topbar">
+          <button id="btn-home" class="btn-home-pill" title="Return to Home Screen">
+            &#8592; HOME SCREEN
+          </button>
+          <div id="game-title-banner" class="game-title-banner">GAME TITLE</div>
+          <div class="topbar-actions">
+            <span id="game-ds-badge" class="ds-pill">Data Structure</span>
+            <button id="btn-checklist" class="btn-checklist" title="View Rules & Checklist">
+              &#9776; Rules &amp; Checklist
+            </button>
+          </div>
+        </header>
+
+        <div id="game-stage" class="game-stage"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- RULES & CHECKLIST MODAL -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">Game Rules</h2>
+        <button id="modal-close" class="modal-close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Core DSA library & shared utilities -->
+  <script src="js/dsa.js"></script>
+  <!-- 10 Games -->
+  <script src="js/games/game1-freedox.js"></script>
+  <script src="js/games/game2-wormsurve.js"></script>
+  <script src="js/games/game3-dmap.js"></script>
+  <script src="js/games/game4-tortoise-lake.js"></script>
+  <script src="js/games/game5-cross-me.js"></script>
+  <script src="js/games/game6-cyber-escape.js"></script>
+  <script src="js/games/game7-toll-master.js"></script>
+  <script src="js/games/game8-ticket-counter.js"></script>
+  <script src="js/games/game9-classroom-chaos.js"></script>
+  <script src="js/games/game10-airport-runway.js"></script>
+  <!-- App Router & Registry -->
+  <script src="js/main.js"></script>
+</body>
+</html>
